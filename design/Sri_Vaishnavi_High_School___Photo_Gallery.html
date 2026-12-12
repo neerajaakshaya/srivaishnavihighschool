@@ -1,0 +1,1286 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery — Sri Vaishnavi High School</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="834d0bfed12ee36c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy-blue': '#0B2249',
+        'royal-blue': '#1E40AF',
+        'golden-yellow': '#F5B800',
+        'pure-white': '#FFFFFF',
+        'soft-light-blue': '#EAF1FF',
+        'primary': '#0B2249',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D8E2FF',
+        'on-primary-container': '#021A41',
+        'secondary': '#1E40AF',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DDE1FF',
+        'on-secondary-container': '#001453',
+        'accent': '#F5B800',
+        'on-accent': '#0B2249',
+        'accent-hover': '#D9A300',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1C30',
+        'surface-soft': '#EAF1FF',
+        'on-surface-soft': '#0B2249',
+        'surface-container': '#F4F7FC',
+        'on-surface-variant': '#38485D',
+        'outline': '#9CACC5',
+        'outline-variant': '#D3E4FE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'whatsapp': '#15803D',
+        'whatsapp-hover': '#166534',
+        'on-whatsapp': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.75px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Sticky Navigation Bar (Shared Shell) -->
+    <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm min-h-[76px] py-gutter-sm">
+
+          <!-- Left: School Logo + Name + Location Subtitle -->
+          <a href="../home/Home.html" class="flex items-center gap-gutter-sm min-w-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6IZQI9AXGdJOUqg0Uvsf0ew-kqVdgjgEQ4bWMVGG_8T5j0JPWL_vIAhgwKTWJjFFQd5wXRzdhAnB83SAlZUwCtsfQIwSdTHJ3Sl_NazUHsrgvyPa30D71_RglG2nRBF8mYzWvgZwP80GH45UkBOiXfY4rZT3ovOroD1PwYND_ePlzvlweIcFctqVFPOb3Q4tXM8mpFcRG6wg3EVmeSOF6cxe7TCUHs-APCQh5zDl0dH8ATBcnnbL7tw" alt="Sri Vaishnavi High School Official Logo" class="w-11 h-11 md:w-12 md:h-12 object-contain rounded bg-pure-white shrink-0 transition-transform duration-state-change ease-state-change group-hover:scale-[1.03]" data-stitch-original-src="fc2f08c6239fbc8a===../../uploads/img_6391-306892.jpg">
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-primary leading-tight tracking-tight truncate sm:whitespace-nowrap">Sri Vaishnavi High School</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant truncate sm:whitespace-nowrap">Magapet, Mulugu District</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Links + Enquire Now CTA -->
+          <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-0.5">
+            <a href="../home/Home.html" class="px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Home</span>
+            </a>
+
+            <!-- About Us Dropdown -->
+            <div data-component-id="dropdown-menu-standard" data-component-type="dropdown-menu" data-component-variant="standard" class="relative nav-dropdown">
+              <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menu-about" class="nav-dropdown-trigger inline-flex items-center gap-0.5 px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span data-design-text-token="label-lg">About Us</span>
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </button>
+              <ul role="menu" id="menu-about" hidden class="nav-dropdown-menu absolute left-0 mt-gutter-xs w-56 rounded-md bg-surface border border-outline-variant shadow-lg py-gutter-sm z-50">
+                <li role="menuitem">
+                  <a href="../home/Home.html#about-story" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Our Heritage &amp; Vision</span>
+                  </a>
+                </li>
+                <li role="menuitem">
+                  <a href="../home/Home.html#about-milestone" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">10 Years of Excellence</span>
+                  </a>
+                </li>
+                <li role="menuitem">
+                  <a href="../home/Home.html#about-board" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Telangana State Board</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Academics Dropdown -->
+            <div data-component-id="dropdown-menu-standard" data-component-type="dropdown-menu" data-component-variant="standard" class="relative nav-dropdown">
+              <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menu-academics" class="nav-dropdown-trigger inline-flex items-center gap-0.5 px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span data-design-text-token="label-lg">Academics</span>
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </button>
+              <ul role="menu" id="menu-academics" hidden class="nav-dropdown-menu absolute left-0 mt-gutter-xs w-60 rounded-md bg-surface border border-outline-variant shadow-lg py-gutter-sm z-50">
+                <li role="menuitem">
+                  <a href="../home/Home.html#academics-preprimary" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Pre-Primary (Nursery – UKG)</span>
+                  </a>
+                </li>
+                <li role="menuitem">
+                  <a href="../home/Home.html#academics-primary" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Primary (1st – 5th Class)</span>
+                  </a>
+                </li>
+                <li role="menuitem">
+                  <a href="../home/Home.html#academics-middle" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Middle School (6th – 8th Class)</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <a href="../facilities/Facilities.html" class="px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Facilities</span>
+            </a>
+
+            <a href="../team/Team.html" class="px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Our Team</span>
+            </a>
+
+            <a href="../transportation/Transportation.html" class="px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Transportation</span>
+            </a>
+
+            <a href="#gallery-top" class="px-2 py-2 rounded font-label text-label-lg text-secondary bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Gallery</span>
+            </a>
+
+            <!-- Admissions Dropdown -->
+            <div data-component-id="dropdown-menu-standard" data-component-type="dropdown-menu" data-component-variant="standard" class="relative nav-dropdown">
+              <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menu-admissions" class="nav-dropdown-trigger inline-flex items-center gap-0.5 px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <span data-design-text-token="label-lg">Admissions</span>
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </button>
+              <ul role="menu" id="menu-admissions" hidden class="nav-dropdown-menu absolute right-0 mt-gutter-xs w-56 rounded-md bg-surface border border-outline-variant shadow-lg py-gutter-sm z-50">
+                <li role="menuitem">
+                  <a href="../home/Home.html#admissions-process" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Admission Guidelines</span>
+                  </a>
+                </li>
+                <li role="menuitem">
+                  <a href="../home/Home.html#admissions-classes" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Nursery to 8th Class</span>
+                  </a>
+                </li>
+                <li role="menuitem">
+                  <a href="#admission-cta" class="block px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface hover:bg-surface-soft hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Admission Enquiry</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <a href="../home/Home.html#contact" class="px-2 py-2 rounded font-label text-label-lg text-on-surface hover:text-secondary hover:bg-surface-soft whitespace-nowrap transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-lg">Contact Us</span>
+            </a>
+          </nav>
+
+          <!-- Right Actions: Golden Yellow ENQUIRE NOW + Mobile Hamburger -->
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-accent text-on-accent font-label text-label-lg tracking-wide whitespace-nowrap shadow-sm transition-colors duration-state-change ease-state-change hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 active:scale-[0.99]">
+              <span data-design-text-token="label-lg">ENQUIRE NOW</span>
+            </button>
+
+            <!-- COMPONENT: button-icon (Mobile/Tablet Hamburger) -->
+            <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded text-primary bg-surface-soft hover:bg-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span id="mobile-menu-icon" class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Responsive Mobile & Tablet Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="xl:hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-md shadow-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../home/Home.html" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../home/Home.html#about-story" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">About Us</span>
+          </a>
+          <a href="../home/Home.html#academics-preprimary" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">Academics</span>
+          </a>
+          <a href="../facilities/Facilities.html" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">Facilities</span>
+          </a>
+          <a href="../team/Team.html" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">Our Team</span>
+          </a>
+          <a href="../transportation/Transportation.html" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">Transportation</span>
+          </a>
+          <a href="#gallery-top" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-secondary bg-surface-soft">
+            <span data-design-text-token="label-lg">Gallery</span>
+          </a>
+          <a href="#admission-cta" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">Admissions</span>
+          </a>
+          <a href="../home/Home.html#contact" class="px-gutter-md py-2.5 rounded font-label text-label-lg text-on-surface hover:bg-surface-soft">
+            <span data-design-text-token="label-lg">Contact Us</span>
+          </a>
+
+          <div class="pt-gutter-sm sm:hidden">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg tracking-wide shadow-sm transition-colors duration-state-change ease-state-change hover:bg-accent-hover">
+              <span data-design-text-token="label-lg">ENQUIRE NOW</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="gallery-top" class="flex-1 flex flex-col">
+
+      <!-- PAGE HERO: Photo Collage of Actual School Photographs -->
+      <section class="relative bg-primary text-pure-white overflow-hidden py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Left: Hero Copy -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md z-10">
+              <span data-design-text-token="label-md" class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-deep-navy-blue/80 border border-golden-yellow/50 text-golden-yellow font-label text-label-md uppercase tracking-wider">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">photo_library</span>
+                PHOTO GALLERY
+              </span>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-pure-white text-balance">Moments That Make Our Journey Special</h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-soft-light-blue max-w-prose text-pretty">Explore the memories, celebrations, activities and everyday experiences of Sri Vaishnavi High School.</p>
+
+              <div class="pt-gutter-xs flex flex-wrap items-center gap-gutter-md">
+                <a href="#photo-gallery" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg tracking-wide shadow-md transition-colors duration-state-change ease-state-change hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white">
+                  <span data-design-text-token="label-lg">BROWSE PHOTOS</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+                <a href="#featured-moments" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-soft-light-blue/40 text-pure-white font-label text-label-lg tracking-wide transition-colors duration-state-change ease-state-change hover:bg-royal-blue/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white">
+                  <span data-design-text-token="label-lg">FEATURED MOMENTS</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Collage of Authentic School Photographs -->
+            <div class="lg:col-span-6">
+              <div class="grid grid-cols-6 gap-gutter-sm">
+                <div class="col-span-3 row-span-2 rounded-lg overflow-hidden border border-royal-blue/60 shadow-lg bg-deep-navy-blue">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUrrgvrS6TP8CfH_TVx3A-W-eo6oUcD3baiGEIKgD1P7rOSOzAA8FOZD2mlJ73yPCFIpHLzhC94btQxpgzKvgsJ9lFB12RCzVf4wFhtk36otT8abpM6LETOeTK4qEpBcdi3AeHd4ZaTHpnqzLvMBqfgKGPeddeS7cY_N14Ga1n1WoVltFH7YbDKzNvsi_9FMYVEAk5eqZ1LvjfiPuFgWRkUyjNUckh-M1o6d4ExXjbebULPfZM9fKqLg" alt="Independence Day flag hoisting ceremony in the school courtyard" class="w-full h-56 sm:h-64 object-cover object-center" data-stitch-original-src="e4545f8f8b740355===../../uploads/11d5ea57-af27-4421-9858-c88517595b19-6e3549.jpg">
+                </div>
+                <div class="col-span-3 rounded-lg overflow-hidden border border-royal-blue/60 shadow-lg bg-deep-navy-blue">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqzuVUK7DASAPwxDrwEIDP4ENtxT3_FKoZIDMTpvkaNscz6AIMTDRV4YhF0zCo2q8JzFeaxlUiMhAjqWRb7emE3VC18Ppd_8CO9tShIk5ZfGb1lmeFyAx6tKpJbIwqJznJJ7U24cbjrHvhPFmKVFkwdpjsz5FMe_s70mmqKAhPCXkslw8KNJnzDN4Z5GUEyVGvGKs3r9ywj2AGX1N-UBZ7SpZeYvn72cP4BwVhEJ4H4Wf2kVfYU09w3w" alt="Sankranti celebration with students, teachers, and rangoli" class="w-full h-28 sm:h-32 object-cover object-center" data-stitch-original-src="99220126926f6c8f===../../uploads/1492c7e8-d44b-41bb-b935-cce17d8d1995-fe6074.jpg">
+                </div>
+                <div class="col-span-3 rounded-lg overflow-hidden border border-royal-blue/60 shadow-lg bg-deep-navy-blue">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDMR-yg2DE0_4Ec3GSWub8YaO5RY_Hc8S1ddAFiMumszSXmML56wmfG-iGDdPowo5n-3aB8HRsamplZWX8FZ0blLXxFlkPdZ_-fxGtwgBG3SPChP_xgQEpj1wg87DSx9iJ8ibJIUBp0JTiN9LAcaCtJ5M63zRF7d6Q-NmpjlQE0mpzFE62Gx9lxIPnGa8JKssiJYYrP-omHrA93u1svKQOaoFfuhpLpv4DSNZkbUzJVioO4iEjk54gPw" alt="Students studying in a sunlit classroom" class="w-full h-24 sm:h-28 object-cover object-center" data-stitch-original-src="202c854e18c0558a===../../uploads/78ee0e6a-5648-4a27-b5d6-d851a7e36313-ce6d9c.jpg">
+                </div>
+                <div class="col-span-2 rounded-lg overflow-hidden border border-royal-blue/60 shadow-lg bg-deep-navy-blue">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4x0U8oFJRNyfO1YrSgECZ6XuXowJpAb112X4hkLdeCWu_ZGEjLRHEfHq_8KVYrg-1d6jcx9Dpukt0G7jcsuRvGVtMPNZX5q8s6viXHEvQQfc9y_mjLzWUlU4dlLK9J3hpqiXfonL8D1C1rGLuMsEAj9WxPfS-vUKgg2cjADLv7YBYV7-GypUhA94Sacw-P0zCDSwzWtoBy73jTs0O_GwZznLoabu71IqnsxkB2BHYGJn10JHaN6yYQA" alt="Bathukamma floral celebration at school" class="w-full h-28 object-cover object-center" data-stitch-original-src="534fcb8bfb7108cd===../../uploads/4b13caa4-7ad1-466d-ad36-e6ebc94a88d6-aa99c7.jpg">
+                </div>
+                <div class="col-span-2 rounded-lg overflow-hidden border border-royal-blue/60 shadow-lg bg-deep-navy-blue">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHzYRqM1NeFAQ8ywVy9zllCpmjYmPHl-L_6Vs9XIasJ8ayqrTTbbDv9nd8DJbGAMsNEroAYxv5PXNAnIZA2stADIExfAvHC65qcH5XXpJyiTw686dLuos_YIRfMYk5IV_ER4jhWDG1gHYBY2xpAMhf3qLBcHUundhBx5Vqp2cdkt55Po5wVziN-M3uefDZT6sw1cKCVpulE_rjws2O-g2suO4U-UtUQ3AqBtTU3cJbFk-vFqFSVIj4BQ" alt="Students presenting Mathematics Day projects" class="w-full h-28 object-cover object-center" data-stitch-original-src="fef24de2ed57fa15===../../uploads/8b0d856f-3c19-4a2c-9dca-44603f380544-fc3a74.jpg">
+                </div>
+                <div class="col-span-2 rounded-lg overflow-hidden border border-royal-blue/60 shadow-lg bg-deep-navy-blue">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0M4GK1-n9bHhIncoGwO1LZWzUtnCaV3_wSQA7tbf-a_Pxaezwd6B0PbMo2PyJ21xOVJ1oKEzg8QQR1Sy6Qsl5SmG1y5QzjpvnbDEd9qCUAEDQnoSMq7hwNfsivn-27PxAeTVUWmSKtfZCrPZmDD9XCViT-e9KW7sKXU5TfsG4KTgc6EJZNQ8RplPLNijsAXhke8t9FPZX0aM20E2iZ8eeo-s6CLE2Gzpjh1A_NqQF3u5Xs38lgCwl" alt="Students on an educational excursion to Tribal Museum" class="w-full h-28 object-cover object-center" data-stitch-original-src="db6c224b73c81caf===../../uploads/21a2e58f-6172-4cd4-a833-93a8905cba7a-6c52e9.jpg">
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 1 & 2: MASONRY PHOTO GALLERY WITH CATEGORY FILTERING & LIGHTBOX -->
+      <section id="photo-gallery" class="bg-surface-soft py-section border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <!-- Header & Photo Count -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase tracking-wider">CAMPUS MEMORIES</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">School Photo Gallery</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Filter by occasion or campus life, and click any photograph to view it in full size.
+              </p>
+            </div>
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-surface border border-outline-variant shadow-sm self-start md:self-auto">
+              <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">collections</span>
+              <span id="gallery-count-label" data-design-text-token="label-md" class="font-label text-label-md text-primary tabular-nums">Showing 25 photos</span>
+            </div>
+          </div>
+
+          <!-- Category Filter Buttons (Empty categories hidden until real photos are added) -->
+          <div role="tablist" aria-label="Photo gallery categories" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-primary text-on-primary shadow-sm transition-colors duration-state-change ease-state-change">All Photos</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="school-campus" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">School Campus</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="classroom-activities" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Classroom Activities</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="management" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Management</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="teachers-staff" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Teachers and Staff</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="independence-day" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Independence Day</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="republic-day" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Republic Day</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="sankranti" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Sankranti</button>
+            <button type="button" role="tab" aria-selected="false" hidden data-empty-category="true" data-filter="holi" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Holi</button>
+            <button type="button" role="tab" aria-selected="false" hidden data-empty-category="true" data-filter="annual-day" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Annual Day</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="sports-games" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Sports and Games</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="cultural-activities" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Cultural Activities</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="student-activities" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Student Activities</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="other-celebrations" class="gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change">Other Celebrations</button>
+          </div>
+
+          <!-- Masonry-Style Responsive Image Gallery -->
+          <div id="masonry-gallery" class="columns-1 sm:columns-2 lg:columns-3 gap-gutter-lg space-y-gutter-lg">
+
+            <!-- Item 1 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="independence-day school-campus" data-category-label="Independence Day" data-caption="Independence Day flag-hoisting ceremony in the school courtyard with students and teachers." data-editable-date="Independence Day Celebration" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDUrrgvrS6TP8CfH_TVx3A-W-eo6oUcD3baiGEIKgD1P7rOSOzAA8FOZD2mlJ73yPCFIpHLzhC94btQxpgzKvgsJ9lFB12RCzVf4wFhtk36otT8abpM6LETOeTK4qEpBcdi3AeHd4ZaTHpnqzLvMBqfgKGPeddeS7cY_N14Ga1n1WoVltFH7YbDKzNvsi_9FMYVEAk5eqZ1LvjfiPuFgWRkUyjNUckh-M1o6d4ExXjbebULPfZM9fKqLg" data-stitch-original-data-src="e4545f8f8b740355===../../uploads/11d5ea57-af27-4421-9858-c88517595b19-6e3549.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUrrgvrS6TP8CfH_TVx3A-W-eo6oUcD3baiGEIKgD1P7rOSOzAA8FOZD2mlJ73yPCFIpHLzhC94btQxpgzKvgsJ9lFB12RCzVf4wFhtk36otT8abpM6LETOeTK4qEpBcdi3AeHd4ZaTHpnqzLvMBqfgKGPeddeS7cY_N14Ga1n1WoVltFH7YbDKzNvsi_9FMYVEAk5eqZ1LvjfiPuFgWRkUyjNUckh-M1o6d4ExXjbebULPfZM9fKqLg" alt="Independence Day flag-hoisting ceremony in the school courtyard" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="e4545f8f8b740355===../../uploads/11d5ea57-af27-4421-9858-c88517595b19-6e3549.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Independence Day</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Independence Day Celebration</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Independence Day flag-hoisting ceremony in the school courtyard with students and teachers.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="student-activities classroom-activities" data-category-label="Student Activities" data-caption="Math&#39;s Museum and National Mathematics Day exhibition in the school courtyard." data-editable-date="National Mathematics Day" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBHbxk5O1domfnTBYwL6RJKWi2eAwuUkIACGZH4HJ18ljZatF6NqKGrXadfhEZh7T2kM8gyZzKNuiVXSwazQUdxXsBkfavoWpj5uNO88a8xJ1tiRZEhuXEWTN7SvO2mMU6K82gsiiaXLsvNk82oEUMUC-UsN3-5x6r8LBGh5koSPuP4l5zzUVePfqcs6A_Na3C7mzPh4i_Wy3daVO1M0aEyuSYd9Wv74C9a5ovfFgNaiebVfP44uXcfOA" data-stitch-original-data-src="b230e38484dacce8===../../uploads/e81609ff-1172-4646-915d-2fc69a3c201a-2f2227.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHbxk5O1domfnTBYwL6RJKWi2eAwuUkIACGZH4HJ18ljZatF6NqKGrXadfhEZh7T2kM8gyZzKNuiVXSwazQUdxXsBkfavoWpj5uNO88a8xJ1tiRZEhuXEWTN7SvO2mMU6K82gsiiaXLsvNk82oEUMUC-UsN3-5x6r8LBGh5koSPuP4l5zzUVePfqcs6A_Na3C7mzPh4i_Wy3daVO1M0aEyuSYd9Wv74C9a5ovfFgNaiebVfP44uXcfOA" alt="Math&#39;s Museum and National Mathematics Day exhibition" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="b230e38484dacce8===../../uploads/e81609ff-1172-4646-915d-2fc69a3c201a-2f2227.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Student Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">National Mathematics Day</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Math&#39;s Museum and National Mathematics Day exhibition in the school courtyard.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="sankranti cultural-activities teachers-staff" data-category-label="Sankranti" data-caption="Sankranti celebration with teachers and students in traditional attire around colourful rangoli." data-editable-date="Sankranti Celebration" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCqzuVUK7DASAPwxDrwEIDP4ENtxT3_FKoZIDMTpvkaNscz6AIMTDRV4YhF0zCo2q8JzFeaxlUiMhAjqWRb7emE3VC18Ppd_8CO9tShIk5ZfGb1lmeFyAx6tKpJbIwqJznJJ7U24cbjrHvhPFmKVFkwdpjsz5FMe_s70mmqKAhPCXkslw8KNJnzDN4Z5GUEyVGvGKs3r9ywj2AGX1N-UBZ7SpZeYvn72cP4BwVhEJ4H4Wf2kVfYU09w3w" data-stitch-original-data-src="99220126926f6c8f===../../uploads/1492c7e8-d44b-41bb-b935-cce17d8d1995-fe6074.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqzuVUK7DASAPwxDrwEIDP4ENtxT3_FKoZIDMTpvkaNscz6AIMTDRV4YhF0zCo2q8JzFeaxlUiMhAjqWRb7emE3VC18Ppd_8CO9tShIk5ZfGb1lmeFyAx6tKpJbIwqJznJJ7U24cbjrHvhPFmKVFkwdpjsz5FMe_s70mmqKAhPCXkslw8KNJnzDN4Z5GUEyVGvGKs3r9ywj2AGX1N-UBZ7SpZeYvn72cP4BwVhEJ4H4Wf2kVfYU09w3w" alt="Sankranti celebration with teachers and students in traditional attire" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="99220126926f6c8f===../../uploads/1492c7e8-d44b-41bb-b935-cce17d8d1995-fe6074.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Sankranti</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sankranti Celebration</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Sankranti celebration with teachers and students in traditional attire around colourful rangoli.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 4 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="school-campus" data-category-label="School Campus" data-caption="Sri Vaishnavi High School two-story campus building and open playground in Magapet." data-editable-date="Campus Grounds" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAtOj9uwAHBJxq9mByqejzMw1HcRSJbjpd60IGSTA16P0rMDzxjMc7upp3kmSaDMiX7tHgWiQFtx5QLyrApc8QlVCLkwn3JuodAl5Y5jYZYIxIhzJhMOy60iutZipzy0LUiN7yKA6STrLMV2sWwiwfc6ydQbXItXPPYVD3_0K0Xgr2jbZq3DUQQpZQTyFt3rC_kpLEH6YGkmX14HL_-Ak8WGPOjlqPDXeWtZY0rBV8-98EPONVemQVLXg" data-stitch-original-data-src="31b3683cf612e7ed===../../uploads/d4da1b36-07a9-4f31-a96b-7b830aed8de5-6be149.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtOj9uwAHBJxq9mByqejzMw1HcRSJbjpd60IGSTA16P0rMDzxjMc7upp3kmSaDMiX7tHgWiQFtx5QLyrApc8QlVCLkwn3JuodAl5Y5jYZYIxIhzJhMOy60iutZipzy0LUiN7yKA6STrLMV2sWwiwfc6ydQbXItXPPYVD3_0K0Xgr2jbZq3DUQQpZQTyFt3rC_kpLEH6YGkmX14HL_-Ak8WGPOjlqPDXeWtZY0rBV8-98EPONVemQVLXg" alt="Sri Vaishnavi High School campus building and playground" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="31b3683cf612e7ed===../../uploads/d4da1b36-07a9-4f31-a96b-7b830aed8de5-6be149.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">School Campus</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Campus Grounds</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Sri Vaishnavi High School two-story campus building and open playground in Magapet.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 5 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="cultural-activities other-celebrations" data-category-label="Cultural Activities" data-caption="Bathukamma floral arrangement celebration with students and staff in traditional dress." data-editable-date="Bathukamma Festival" data-src="https://lh3.googleusercontent.com/aida/ALJJyrC4x0U8oFJRNyfO1YrSgECZ6XuXowJpAb112X4hkLdeCWu_ZGEjLRHEfHq_8KVYrg-1d6jcx9Dpukt0G7jcsuRvGVtMPNZX5q8s6viXHEvQQfc9y_mjLzWUlU4dlLK9J3hpqiXfonL8D1C1rGLuMsEAj9WxPfS-vUKgg2cjADLv7YBYV7-GypUhA94Sacw-P0zCDSwzWtoBy73jTs0O_GwZznLoabu71IqnsxkB2BHYGJn10JHaN6yYQA" data-stitch-original-data-src="534fcb8bfb7108cd===../../uploads/4b13caa4-7ad1-466d-ad36-e6ebc94a88d6-aa99c7.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4x0U8oFJRNyfO1YrSgECZ6XuXowJpAb112X4hkLdeCWu_ZGEjLRHEfHq_8KVYrg-1d6jcx9Dpukt0G7jcsuRvGVtMPNZX5q8s6viXHEvQQfc9y_mjLzWUlU4dlLK9J3hpqiXfonL8D1C1rGLuMsEAj9WxPfS-vUKgg2cjADLv7YBYV7-GypUhA94Sacw-P0zCDSwzWtoBy73jTs0O_GwZznLoabu71IqnsxkB2BHYGJn10JHaN6yYQA" alt="Bathukamma floral celebration at Sri Vaishnavi High School" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="534fcb8bfb7108cd===../../uploads/4b13caa4-7ad1-466d-ad36-e6ebc94a88d6-aa99c7.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Cultural Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Bathukamma Festival</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Bathukamma floral arrangement celebration with students and staff in traditional dress.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 6 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="classroom-activities" data-category-label="Classroom Activities" data-caption="Students focused on daily lessons in a bright, spacious classroom." data-editable-date="Daily Classroom Learning" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDDMR-yg2DE0_4Ec3GSWub8YaO5RY_Hc8S1ddAFiMumszSXmML56wmfG-iGDdPowo5n-3aB8HRsamplZWX8FZ0blLXxFlkPdZ_-fxGtwgBG3SPChP_xgQEpj1wg87DSx9iJ8ibJIUBp0JTiN9LAcaCtJ5M63zRF7d6Q-NmpjlQE0mpzFE62Gx9lxIPnGa8JKssiJYYrP-omHrA93u1svKQOaoFfuhpLpv4DSNZkbUzJVioO4iEjk54gPw" data-stitch-original-data-src="202c854e18c0558a===../../uploads/78ee0e6a-5648-4a27-b5d6-d851a7e36313-ce6d9c.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDMR-yg2DE0_4Ec3GSWub8YaO5RY_Hc8S1ddAFiMumszSXmML56wmfG-iGDdPowo5n-3aB8HRsamplZWX8FZ0blLXxFlkPdZ_-fxGtwgBG3SPChP_xgQEpj1wg87DSx9iJ8ibJIUBp0JTiN9LAcaCtJ5M63zRF7d6Q-NmpjlQE0mpzFE62Gx9lxIPnGa8JKssiJYYrP-omHrA93u1svKQOaoFfuhpLpv4DSNZkbUzJVioO4iEjk54gPw" alt="Students seated at desks studying in a sunlit classroom" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="202c854e18c0558a===../../uploads/78ee0e6a-5648-4a27-b5d6-d851a7e36313-ce6d9c.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Classroom Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Daily Classroom Learning</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students focused on daily lessons in a bright, spacious classroom.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 7 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="student-activities classroom-activities" data-category-label="Student Activities" data-caption="Students presenting handmade Mathematics Day charts and fraction models." data-editable-date="Mathematics Day Exhibition" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBHzYRqM1NeFAQ8ywVy9zllCpmjYmPHl-L_6Vs9XIasJ8ayqrTTbbDv9nd8DJbGAMsNEroAYxv5PXNAnIZA2stADIExfAvHC65qcH5XXpJyiTw686dLuos_YIRfMYk5IV_ER4jhWDG1gHYBY2xpAMhf3qLBcHUundhBx5Vqp2cdkt55Po5wVziN-M3uefDZT6sw1cKCVpulE_rjws2O-g2suO4U-UtUQ3AqBtTU3cJbFk-vFqFSVIj4BQ" data-stitch-original-data-src="fef24de2ed57fa15===../../uploads/8b0d856f-3c19-4a2c-9dca-44603f380544-fc3a74.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHzYRqM1NeFAQ8ywVy9zllCpmjYmPHl-L_6Vs9XIasJ8ayqrTTbbDv9nd8DJbGAMsNEroAYxv5PXNAnIZA2stADIExfAvHC65qcH5XXpJyiTw686dLuos_YIRfMYk5IV_ER4jhWDG1gHYBY2xpAMhf3qLBcHUundhBx5Vqp2cdkt55Po5wVziN-M3uefDZT6sw1cKCVpulE_rjws2O-g2suO4U-UtUQ3AqBtTU3cJbFk-vFqFSVIj4BQ" alt="Students showcasing Mathematics Day charts and models" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="fef24de2ed57fa15===../../uploads/8b0d856f-3c19-4a2c-9dca-44603f380544-fc3a74.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Student Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Mathematics Day Exhibition</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students presenting handmade Mathematics Day charts and fraction models.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 8 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="student-activities" data-category-label="Student Activities" data-caption="Students and teachers visiting the Tribal Museum I.T.D.A. Bhadrachalam on an educational excursion." data-editable-date="Educational Excursion" data-src="https://lh3.googleusercontent.com/aida/ALJJyrA0M4GK1-n9bHhIncoGwO1LZWzUtnCaV3_wSQA7tbf-a_Pxaezwd6B0PbMo2PyJ21xOVJ1oKEzg8QQR1Sy6Qsl5SmG1y5QzjpvnbDEd9qCUAEDQnoSMq7hwNfsivn-27PxAeTVUWmSKtfZCrPZmDD9XCViT-e9KW7sKXU5TfsG4KTgc6EJZNQ8RplPLNijsAXhke8t9FPZX0aM20E2iZ8eeo-s6CLE2Gzpjh1A_NqQF3u5Xs38lgCwl" data-stitch-original-data-src="db6c224b73c81caf===../../uploads/21a2e58f-6172-4cd4-a833-93a8905cba7a-6c52e9.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0M4GK1-n9bHhIncoGwO1LZWzUtnCaV3_wSQA7tbf-a_Pxaezwd6B0PbMo2PyJ21xOVJ1oKEzg8QQR1Sy6Qsl5SmG1y5QzjpvnbDEd9qCUAEDQnoSMq7hwNfsivn-27PxAeTVUWmSKtfZCrPZmDD9XCViT-e9KW7sKXU5TfsG4KTgc6EJZNQ8RplPLNijsAXhke8t9FPZX0aM20E2iZ8eeo-s6CLE2Gzpjh1A_NqQF3u5Xs38lgCwl" alt="Students visiting Tribal Museum I.T.D.A. Bhadrachalam" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="db6c224b73c81caf===../../uploads/21a2e58f-6172-4cd4-a833-93a8905cba7a-6c52e9.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Student Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Educational Excursion</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students and teachers visiting the Tribal Museum I.T.D.A. Bhadrachalam on an educational excursion.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 9 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="management" data-category-label="Management" data-caption="Leadership portrait of Chairman R. Rajeshwar Rao and School Management R. Rajasree." data-editable-date="School Leadership" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAoGaA-0uxuFlNFrliwPKAMSRzVCxDkt667qm0lwXSziGxB8Rz2uk-eAyUa3V663_PkfdA8luga9oP8MCgQnf9calL1qqOJOXK78o79vUOwp1Il-d0rNi9aDYx9hrfU_wVzqTKBe5kFPYYTOzWQdo7AglE_wTZm8i_7x-I_hdHLsA5trQPABYUZMo5bZ9clcXocJw082gZYpiMSNtpn2dL-xD4PKCzIL7IDAOv7_bJk-N3z9kiNbiyZ-A" data-stitch-original-data-src="2ada218e81ba8e20===../../uploads/img_6400-2-7a76c4.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAoGaA-0uxuFlNFrliwPKAMSRzVCxDkt667qm0lwXSziGxB8Rz2uk-eAyUa3V663_PkfdA8luga9oP8MCgQnf9calL1qqOJOXK78o79vUOwp1Il-d0rNi9aDYx9hrfU_wVzqTKBe5kFPYYTOzWQdo7AglE_wTZm8i_7x-I_hdHLsA5trQPABYUZMo5bZ9clcXocJw082gZYpiMSNtpn2dL-xD4PKCzIL7IDAOv7_bJk-N3z9kiNbiyZ-A" alt="R. Rajeshwar Rao and R. Rajasree at Sri Vaishnavi High School" class="w-full h-auto object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="2ada218e81ba8e20===../../uploads/img_6400-2-7a76c4.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Management</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">School Leadership</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Leadership portrait of Chairman R. Rajeshwar Rao and School Management R. Rajasree.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 10 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="classroom-activities student-activities" data-category-label="Classroom Activities" data-caption="Student showcasing a handmade decorative floral craft created during a creative activity." data-editable-date="Creative Craft Activity" data-src="https://lh3.googleusercontent.com/aida/ALJJyrD6BBKaWdGujlCwQ3WWa8P1M-zVHcUfNSx-EFdPqapU_et0_bxuFIkwyccBHZylTi4LPfNWyv9vF9W2xlM9JA90ls-xR4Kmib3dBAER1QSKRqX1zY0gDRgA9IUo33NoQ4pZQI-yTacMI2LZE_2L59xFcZ96yXITY3rRewWwK9jY24GwHtP28nQvLnI6_AknE3ZjLIbLkoUJ1S2fGxK6FzbhkUosLGAMAaAf7uWkc5MR-djKcY_FZkV4GA" data-stitch-original-data-src="13b6a326f5ab3444===../../uploads/7c2af438-ae41-482d-a3f6-90beaf6d5f1e-d72828.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6BBKaWdGujlCwQ3WWa8P1M-zVHcUfNSx-EFdPqapU_et0_bxuFIkwyccBHZylTi4LPfNWyv9vF9W2xlM9JA90ls-xR4Kmib3dBAER1QSKRqX1zY0gDRgA9IUo33NoQ4pZQI-yTacMI2LZE_2L59xFcZ96yXITY3rRewWwK9jY24GwHtP28nQvLnI6_AknE3ZjLIbLkoUJ1S2fGxK6FzbhkUosLGAMAaAf7uWkc5MR-djKcY_FZkV4GA" alt="Student holding handmade floral craft in school uniform" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="13b6a326f5ab3444===../../uploads/7c2af438-ae41-482d-a3f6-90beaf6d5f1e-d72828.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Classroom Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Creative Craft Activity</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Student showcasing a handmade decorative floral craft created during a creative activity.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 11 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="school-campus" data-category-label="School Campus" data-caption="Morning student assembly on the Sri Vaishnavi High School campus." data-editable-date="Morning Assembly" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDn3G_GJYgg7pNAudUinKj3YecZez5-G2ZKwA_4DxS1IDGNuyno7ZBHS_W4dVYWynZ9RK4lNiZK6iIeKWrtwB9GzfP4M58Aocza49dtdex_s9dnu7BwAuuoe7S7pzCiMYrls5hBQZQUC7LweqpxDqymjywPqtkbSzwQxZ4YUOOLDaTsm2t4rGHHUDCXxgoWzPjqKGp7Q89JOqv-FzlD-poIPfnAdr6SBJgSmPjV8s9nf0oVugKdx-it2g" data-stitch-original-data-src="7f8e961b4df96c09===../../uploads/de93122d-96f3-4e45-a589-81e2ae87f380-097ec4.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDn3G_GJYgg7pNAudUinKj3YecZez5-G2ZKwA_4DxS1IDGNuyno7ZBHS_W4dVYWynZ9RK4lNiZK6iIeKWrtwB9GzfP4M58Aocza49dtdex_s9dnu7BwAuuoe7S7pzCiMYrls5hBQZQUC7LweqpxDqymjywPqtkbSzwQxZ4YUOOLDaTsm2t4rGHHUDCXxgoWzPjqKGp7Q89JOqv-FzlD-poIPfnAdr6SBJgSmPjV8s9nf0oVugKdx-it2g" alt="Morning assembly in the school campus courtyard" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="7f8e961b4df96c09===../../uploads/de93122d-96f3-4e45-a589-81e2ae87f380-097ec4.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">School Campus</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Morning Assembly</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Morning student assembly on the Sri Vaishnavi High School campus.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 12 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="management" data-category-label="Management" data-caption="Young students greeting Chairman R. Rajeshwar Rao with flowers." data-editable-date="Campus Moment" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAck4Jy0CC8gUreBACCMs2Z5fskKp3CMg1ZWTvqt--Xde-CvSKZkMNao40GsBrAcBnoyC6c8hE37lk5cqEqPB7Fs29dfpNzOJfa0A34ljjwtXU92b8PsPapdc2clBxICZchX9174Xj718amLA2clJt0BQNJIxiA4hyyXLEcVJLPqiSjjofiLOiGuLIgYbmQ4I1l1GbbW5UzK_mxVAHZij0-e3CQq9CUiLw9XHHt0kNL_U3xGEumFaLvFA" data-stitch-original-data-src="ffb61d52b2aa1016===../../uploads/488c3a8f-8e41-40a7-be0b-2ba1cbe64967-22ed1b.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAck4Jy0CC8gUreBACCMs2Z5fskKp3CMg1ZWTvqt--Xde-CvSKZkMNao40GsBrAcBnoyC6c8hE37lk5cqEqPB7Fs29dfpNzOJfa0A34ljjwtXU92b8PsPapdc2clBxICZchX9174Xj718amLA2clJt0BQNJIxiA4hyyXLEcVJLPqiSjjofiLOiGuLIgYbmQ4I1l1GbbW5UzK_mxVAHZij0-e3CQq9CUiLw9XHHt0kNL_U3xGEumFaLvFA" alt="Young students with flowers alongside Chairman R. Rajeshwar Rao" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="ffb61d52b2aa1016===../../uploads/488c3a8f-8e41-40a7-be0b-2ba1cbe64967-22ed1b.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Management</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Campus Moment</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Young students greeting Chairman R. Rajeshwar Rao with flowers.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 13 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="teachers-staff other-celebrations" data-category-label="Teachers and Staff" data-caption="Teachers and students gathered in the school courtyard for a campus celebration." data-editable-date="School Celebration" data-src="https://lh3.googleusercontent.com/aida/ALJJyrD1O5g85tivagV6awdWV3hTjqr28lDFgqsazwuB89mrg7vjsuNe9oYcMd1JeiliuySCbR9TxnXOysZ9aSGjVXWsoybZmnd-B03Urt8-5nnz4h9IIhmj126YK-Xmn-mRvtDpbLsegfmMl1enYUHCSAeEm3tEm-q-VLjQEG-ngUSOlrd08iFcSyRQs92sAhTA40A9o4Wvd3s8qvsAx1JywvELpsIpBqOHLhE5a2kKt2QI726W8N0k44pWIA" data-stitch-original-data-src="caaeae98910bbbfa===../../uploads/img_6395-f0d57b.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1O5g85tivagV6awdWV3hTjqr28lDFgqsazwuB89mrg7vjsuNe9oYcMd1JeiliuySCbR9TxnXOysZ9aSGjVXWsoybZmnd-B03Urt8-5nnz4h9IIhmj126YK-Xmn-mRvtDpbLsegfmMl1enYUHCSAeEm3tEm-q-VLjQEG-ngUSOlrd08iFcSyRQs92sAhTA40A9o4Wvd3s8qvsAx1JywvELpsIpBqOHLhE5a2kKt2QI726W8N0k44pWIA" alt="School courtyard celebration with teachers and students" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="caaeae98910bbbfa===../../uploads/img_6395-f0d57b.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Teachers and Staff</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">School Celebration</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Teachers and students gathered in the school courtyard for a campus celebration.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 14 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="student-activities" data-category-label="Student Activities" data-caption="Students planting saplings together to care for greenery and nature." data-editable-date="Environmental Activity" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDapQkoURp8qBdspMwpn3YO_y3fMNCoZL2qD-sfWcHgQ1ohYiTZsrVdBfvjQTwp9yYWYZ28iPM2g7r9WBZUrG2MMt2HLqJ2Q4N_V97Vi6obrBRRc56SijHsyuGhPZ4bYSfr_gAypsTFH3k5P9QzXvQ5pikC5z_a2oQQcxHX0wvNYbFyXXedP0VIvi2alQkpSYTVuVx7UqmualEFWChhW8DxKABIBw0bn8GKoEcCR5sDSYTHeQ3QXROm0A" data-stitch-original-data-src="f92156e8f8cca349===../../uploads/50a0ff7c-9d16-476b-849a-7d33423b19c7-1b92c3.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDapQkoURp8qBdspMwpn3YO_y3fMNCoZL2qD-sfWcHgQ1ohYiTZsrVdBfvjQTwp9yYWYZ28iPM2g7r9WBZUrG2MMt2HLqJ2Q4N_V97Vi6obrBRRc56SijHsyuGhPZ4bYSfr_gAypsTFH3k5P9QzXvQ5pikC5z_a2oQQcxHX0wvNYbFyXXedP0VIvi2alQkpSYTVuVx7UqmualEFWChhW8DxKABIBw0bn8GKoEcCR5sDSYTHeQ3QXROm0A" alt="Students planting saplings outdoors together" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="f92156e8f8cca349===../../uploads/50a0ff7c-9d16-476b-849a-7d33423b19c7-1b92c3.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Student Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Environmental Activity</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students planting saplings together to care for greenery and nature.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 15 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="classroom-activities" data-category-label="Classroom Activities" data-caption="Students collaborating on hands-on classroom craft models." data-editable-date="Classroom Project" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAIqQybRJDLvgcTMXGVncK3gd2n12Gpvx7PFhV6lJtf8dcf8iz7wpHKZAkK1lFa3qlkfvgANwU9KLjmpvAGFui95SXIMuuVbcBEkm_JgbZ5yMPmMLLXviwJbdVrXVbGd45q1RFco9i9uhzqL3z5fkZPOEE8Em2dVnP3XuBsDNa28-dDoOvqURc0RPWFW7SExSsHtdZ9fq0ZAQeHL0T-KuFkyQKJidaEbLaclmzvSvO2xDfdCqjiuPe9sg" data-stitch-original-data-src="bfa18113c5876201===../../uploads/c9d5e862-95a2-4338-a7d8-7b398c2ecd55-f9dd45.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIqQybRJDLvgcTMXGVncK3gd2n12Gpvx7PFhV6lJtf8dcf8iz7wpHKZAkK1lFa3qlkfvgANwU9KLjmpvAGFui95SXIMuuVbcBEkm_JgbZ5yMPmMLLXviwJbdVrXVbGd45q1RFco9i9uhzqL3z5fkZPOEE8Em2dVnP3XuBsDNa28-dDoOvqURc0RPWFW7SExSsHtdZ9fq0ZAQeHL0T-KuFkyQKJidaEbLaclmzvSvO2xDfdCqjiuPe9sg" alt="Students working on hands-on classroom craft models" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="bfa18113c5876201===../../uploads/c9d5e862-95a2-4338-a7d8-7b398c2ecd55-f9dd45.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Classroom Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Classroom Project</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students collaborating on hands-on classroom craft models.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 16 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="cultural-activities other-celebrations" data-category-label="Other Celebrations" data-caption="Young students celebrating Raksha Bandhan together in the classroom." data-editable-date="Raksha Bandhan" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDzHg8233HA0pXjeNPNZ3oX4iEuFUb8jhQe5HKLvE_Ti3g-R66RuGmMlQv17_t2uRJp3_i3N1Dx1zKkhiCCBC5py3bZ90rQHBHxDoECNs1ikYLNynrXK23RuyAfwxjR8m77NMx52M7j0xv177hx7YzkWsSPtFJQZ10gSR4U1cYgQmi8yJP7Q-2C4xvEhyTp_QD0G58LUAUlSUps-BFrGFp058axFDQmcIqWcku61epUNpDLFLwZqsy41w" data-stitch-original-data-src="0436ef5d6291bc12===../../uploads/f77af71f-32c7-4551-8a6f-2801ad3360b1-1ff94f.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzHg8233HA0pXjeNPNZ3oX4iEuFUb8jhQe5HKLvE_Ti3g-R66RuGmMlQv17_t2uRJp3_i3N1Dx1zKkhiCCBC5py3bZ90rQHBHxDoECNs1ikYLNynrXK23RuyAfwxjR8m77NMx52M7j0xv177hx7YzkWsSPtFJQZ10gSR4U1cYgQmi8yJP7Q-2C4xvEhyTp_QD0G58LUAUlSUps-BFrGFp058axFDQmcIqWcku61epUNpDLFLwZqsy41w" alt="Young students celebrating Raksha Bandhan in the classroom" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="0436ef5d6291bc12===../../uploads/f77af71f-32c7-4551-8a6f-2801ad3360b1-1ff94f.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Other Celebrations</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Raksha Bandhan</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Young students celebrating Raksha Bandhan together in the classroom.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 17 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="independence-day school-campus" data-category-label="Independence Day" data-caption="National day campus gathering with flag hoisting and school transport." data-editable-date="National Day" data-src="https://lh3.googleusercontent.com/aida/ALJJyrC8ZLB7oAtRSJoB8O9f2bvsZdIauXoULS1G3Hn9x2Hb3Ufj3qDjMcOYzEjR9Ylc4FTwK-_eRDPlhtX02gulnP0LWbrF7Y0cfQJ2AfB8pQg96icq0F_CsslHuGCX-5PGjtNimtOMe0kRa_KR6sqbP9GOtXIokD5W-rX6WgP_GFc8x4p3j_CvKATmtIf0rpWvwr-0UaYAuJRmelAzk0j2ggwfWf6arLMUe0MTYf9I26STgxbXvnN8jwhp" data-stitch-original-data-src="e9e735c10d6561e4===../../uploads/img_6396-fa2af5.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8ZLB7oAtRSJoB8O9f2bvsZdIauXoULS1G3Hn9x2Hb3Ufj3qDjMcOYzEjR9Ylc4FTwK-_eRDPlhtX02gulnP0LWbrF7Y0cfQJ2AfB8pQg96icq0F_CsslHuGCX-5PGjtNimtOMe0kRa_KR6sqbP9GOtXIokD5W-rX6WgP_GFc8x4p3j_CvKATmtIf0rpWvwr-0UaYAuJRmelAzk0j2ggwfWf6arLMUe0MTYf9I26STgxbXvnN8jwhp" alt="Campus national day celebration with flag and school bus" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="e9e735c10d6561e4===../../uploads/img_6396-fa2af5.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Independence Day</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">National Day</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">National day campus gathering with flag hoisting and school transport.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 18 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="teachers-staff cultural-activities" data-category-label="Teachers and Staff" data-caption="School staff celebrating Bathukamma together on campus." data-editable-date="Bathukamma Celebration" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBGRLR3if6mnAYYS_oE6xs0tz_eZsFt82mBYw4L5Ht91ymdcOvq-SJeVqd-MrEu2F-cwyhwGtDmiKqhJNogGgdMuRbRYyrkUb3i51_WZbc5XYV2SylcK0Rljq5rAXRNyXuqxScpZol_iyk8ARJOTNpzj0ohOEEpqHIu-BMz-5v-zBkXSFW_r_YqsvsN6CwFfG0Uu3hy0TNu1mYOVZKl80VyVhvxsL15dp1yKxBi0Ij9cvZ9SW3v8LTIyA" data-stitch-original-data-src="b1abbed38483f9a6===../../uploads/72c3ff48-cfe9-44f3-bc16-7c8291557398-5bf8b7.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGRLR3if6mnAYYS_oE6xs0tz_eZsFt82mBYw4L5Ht91ymdcOvq-SJeVqd-MrEu2F-cwyhwGtDmiKqhJNogGgdMuRbRYyrkUb3i51_WZbc5XYV2SylcK0Rljq5rAXRNyXuqxScpZol_iyk8ARJOTNpzj0ohOEEpqHIu-BMz-5v-zBkXSFW_r_YqsvsN6CwFfG0Uu3hy0TNu1mYOVZKl80VyVhvxsL15dp1yKxBi0Ij9cvZ9SW3v8LTIyA" alt="Bathukamma cultural celebration with school staff" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="b1abbed38483f9a6===../../uploads/72c3ff48-cfe9-44f3-bc16-7c8291557398-5bf8b7.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Teachers and Staff</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Bathukamma Celebration</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">School staff celebrating Bathukamma together on campus.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 19 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="management sankranti other-celebrations" data-category-label="Management" data-caption="R. Rajasree and R. Rajeshwar Rao lighting the Bhogi bonfire with students in the school courtyard." data-editable-date="Sankranti &amp; Bhogi" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCNYo2ETRdfZEssIPrdnm-jzElwkfdaM5L-AJ74tIV5uQ5Qdyv11xtURRnMFMiYicR_Jd4r4esqHyo3j09aFg6mEg5wwBYXdhUi9L_JGi6Nr8zSeQul7YnMhtDxvES9BfR18P1O6d-egByQL8CIHEpHIcJcPedfsU4u3dq4M2qdsPpjb4y4k8L35d7_sOC18YJ9bBfkjWhMC5vyxKkEhrS8h2Mf-us_dCG7QYfvf2Fr7MeutfUpf_XuvA" data-stitch-original-data-src="7240dc827d4ad426===../../uploads/fd6a8214-98fa-4fef-92f0-38f597de6e6f-550763.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNYo2ETRdfZEssIPrdnm-jzElwkfdaM5L-AJ74tIV5uQ5Qdyv11xtURRnMFMiYicR_Jd4r4esqHyo3j09aFg6mEg5wwBYXdhUi9L_JGi6Nr8zSeQul7YnMhtDxvES9BfR18P1O6d-egByQL8CIHEpHIcJcPedfsU4u3dq4M2qdsPpjb4y4k8L35d7_sOC18YJ9bBfkjWhMC5vyxKkEhrS8h2Mf-us_dCG7QYfvf2Fr7MeutfUpf_XuvA" alt="R. Rajasree and R. Rajeshwar Rao with students in the courtyard" class="w-full h-auto object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="7240dc827d4ad426===../../uploads/fd6a8214-98fa-4fef-92f0-38f597de6e6f-550763.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Management</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sankranti &amp; Bhogi</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">R. Rajasree and R. Rajeshwar Rao lighting the Bhogi bonfire with students in the school courtyard.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 20 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="sports-games student-activities school-campus" data-category-label="Sports and Games" data-caption="Students participating in outdoor relay races and balloon games on the marked school playground." data-editable-date="Sports &amp; Games" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAVJU2WghNsW2Ir2AGbP0mvvOtnl5gHli9CxgUfAL9EQH0OvRDKPWdlM5ubBVgIYhWvR0EuLY3wGTjd1sevj290laHhbsw628lYr9EdHkG0KrwGFJwv0b7LNGaXmmB4X9ARJ0EHVTUxTbj0q7yZEWlAJX5lE3FKE0EyccJJ13NQUA0aUgz7VhXoPmgYHv-nOjWxV4VtOpNt43_R7z-UDCOId7zfSbbxmuMEeydfY9rrUW_F23mEyuyPmQ" data-stitch-original-data-src="ef716db9cba25348===../../uploads/3cc90668-8d20-459c-853c-238473a1f169-427e5d.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVJU2WghNsW2Ir2AGbP0mvvOtnl5gHli9CxgUfAL9EQH0OvRDKPWdlM5ubBVgIYhWvR0EuLY3wGTjd1sevj290laHhbsw628lYr9EdHkG0KrwGFJwv0b7LNGaXmmB4X9ARJ0EHVTUxTbj0q7yZEWlAJX5lE3FKE0EyccJJ13NQUA0aUgz7VhXoPmgYHv-nOjWxV4VtOpNt43_R7z-UDCOId7zfSbbxmuMEeydfY9rrUW_F23mEyuyPmQ" alt="Students enjoying outdoor sports and relay games on the school playground" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="ef716db9cba25348===../../uploads/3cc90668-8d20-459c-853c-238473a1f169-427e5d.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Sports and Games</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sports &amp; Games</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students participating in outdoor relay races and balloon games on the marked school playground.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 21 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="classroom-activities other-celebrations cultural-activities" data-category-label="Classroom Activities" data-caption="Students celebrating Raksha Bandhan in the classroom with handmade rakhis, sweets, and festive chalkboard art." data-editable-date="Raksha Bandhan" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBYfgb7MRKZqm8QKKZOZYm-iLxviRf-549TxKsXU1J5X0ZpYi1gUp4AjwADPxYlQBgCdJW_j7JE_fK5eFU542dbrahKIlIuYshtcOFSe-ns7N-GyjlMpYJKREwHamvyssqDdPhjcyHsPCMlyZqxi-PyRL6ms5lzUrqkjjxdjUGrvLsNJRy3DMQVzCGAfbURdROGWOlN3S2p-cWtCIsqXN8gxYaCtL9iusLdnZo_M4de8mgVVXGezs3vIw" data-stitch-original-data-src="bd225df821f6aac9===../../uploads/836ac218-c130-4961-8f27-5e0c092185e7-d12506.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYfgb7MRKZqm8QKKZOZYm-iLxviRf-549TxKsXU1J5X0ZpYi1gUp4AjwADPxYlQBgCdJW_j7JE_fK5eFU542dbrahKIlIuYshtcOFSe-ns7N-GyjlMpYJKREwHamvyssqDdPhjcyHsPCMlyZqxi-PyRL6ms5lzUrqkjjxdjUGrvLsNJRy3DMQVzCGAfbURdROGWOlN3S2p-cWtCIsqXN8gxYaCtL9iusLdnZo_M4de8mgVVXGezs3vIw" alt="Students celebrating Raksha Bandhan in the classroom" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="bd225df821f6aac9===../../uploads/836ac218-c130-4961-8f27-5e0c092185e7-d12506.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Classroom Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Raksha Bandhan</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students celebrating Raksha Bandhan in the classroom with handmade rakhis, sweets, and festive chalkboard art.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 22 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="independence-day republic-day school-campus student-activities" data-category-label="Independence Day" data-caption="Student march-past squad in crisp white uniforms and sashes lined up in the school courtyard." data-editable-date="National Day Parade" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAvXVWqM_xtBDsIXM-ZiYQyhefX4upBt7065_0Fpq6JKn6Y3TdwXDiFUSR3m3Hqy__xGWkrLxLdO4HLHY8PcclYbNTV71MiLFZrVXGpTjeuMGO4gd9di7Eiv05qnRphdGX-R8lyASZ7ARhOE-9vRvPsgE3xbkj9-5PYJf90-CWo8DJZfhtRdZbdlWGJGegUFRCZb8ZMgpAaTi4B9KueHduBRbHiY292XkdfYvh9pRdvNfzwUCRwMVlB" data-stitch-original-data-src="6076959675b531ec===../../uploads/125bcabd-ad2e-4bf2-8823-1103aed74fe6-1682cb.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvXVWqM_xtBDsIXM-ZiYQyhefX4upBt7065_0Fpq6JKn6Y3TdwXDiFUSR3m3Hqy__xGWkrLxLdO4HLHY8PcclYbNTV71MiLFZrVXGpTjeuMGO4gd9di7Eiv05qnRphdGX-R8lyASZ7ARhOE-9vRvPsgE3xbkj9-5PYJf90-CWo8DJZfhtRdZbdlWGJGegUFRCZb8ZMgpAaTi4B9KueHduBRbHiY292XkdfYvh9pRdvNfzwUCRwMVlB" alt="Student parade formation in white uniforms in the school courtyard" class="w-full h-auto object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="6076959675b531ec===../../uploads/125bcabd-ad2e-4bf2-8823-1103aed74fe6-1682cb.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Independence Day</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">National Day Parade</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Student march-past squad in crisp white uniforms and sashes lined up in the school courtyard.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 23 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="cultural-activities other-celebrations" data-category-label="Cultural Activities" data-caption="Students and teachers dressed in traditional festive attire carrying decorated cultural pots during school celebrations." data-editable-date="Cultural Celebration" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBHk0jHFCBPJqrbCG6Ec_JunvCYXYKHhbta2xB2OPl6nJMfbhAUP_tY6Tsm5XXKs6dRYivQYFN0Urks-Mh73zAFF65UOUqnfe2Egyuiy_yp3oNH6GQz-2PsGqxfv28ZMainl5v5ujR2LNKx07jdFc5kNrWQ_HxxNIKA4gUHVsQYGFKqS3vnIjREXNgZd4ga4jleWxKLnkMlUjaxAlalwVHShxsRd29J5SMaP0Mu9Dh-Oz3FTMdRYesPNQ" data-stitch-original-data-src="e294341e2ae70cad===../../uploads/80722248-c5f4-4b6d-b58e-c82ee111f353-7e11e8.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHk0jHFCBPJqrbCG6Ec_JunvCYXYKHhbta2xB2OPl6nJMfbhAUP_tY6Tsm5XXKs6dRYivQYFN0Urks-Mh73zAFF65UOUqnfe2Egyuiy_yp3oNH6GQz-2PsGqxfv28ZMainl5v5ujR2LNKx07jdFc5kNrWQ_HxxNIKA4gUHVsQYGFKqS3vnIjREXNgZd4ga4jleWxKLnkMlUjaxAlalwVHShxsRd29J5SMaP0Mu9Dh-Oz3FTMdRYesPNQ" alt="Students and teachers in traditional attire during cultural festival celebrations" class="w-full h-auto object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="e294341e2ae70cad===../../uploads/80722248-c5f4-4b6d-b58e-c82ee111f353-7e11e8.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Cultural Activities</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Cultural Celebration</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Students and teachers dressed in traditional festive attire carrying decorated cultural pots during school celebrations.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 24 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="sankranti cultural-activities management" data-category-label="Sankranti" data-caption="Pongal and Sankranti festivities on campus with colourful kites, traditional attire, and student blessings." data-editable-date="Pongal / Sankranti" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDyJLiIK6LdN5ciAKF_PZrnil3Ih79sqen40QXwFXnxGh2st4duZDDACVsU6_HGMeAIKkEVmqozKplyuoldBQUg1Fe9MYMZOoRim2Vdn4ehWQFGEWlbzYV8zQ9XHiFAr0ygqEr-sEMaKNZDNDXwJ4dGi-wWU0Ymd_5Y2MNivkqcvTxWHaR9v8gBOTOf6yJ6NbJB2NklOpbSVu1PlNE8j-wlOeMSRCw1ynJSGK0ygOXFL9mmcZiL24la5A" data-stitch-original-data-src="2a9b50c202a04d85===../../uploads/b930a1a6-c07f-454c-9e94-1611e94e5e0f-bd95ea.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyJLiIK6LdN5ciAKF_PZrnil3Ih79sqen40QXwFXnxGh2st4duZDDACVsU6_HGMeAIKkEVmqozKplyuoldBQUg1Fe9MYMZOoRim2Vdn4ehWQFGEWlbzYV8zQ9XHiFAr0ygqEr-sEMaKNZDNDXwJ4dGi-wWU0Ymd_5Y2MNivkqcvTxWHaR9v8gBOTOf6yJ6NbJB2NklOpbSVu1PlNE8j-wlOeMSRCw1ynJSGK0ygOXFL9mmcZiL24la5A" alt="Pongal and Sankranti celebration with management and students on campus" class="w-full h-auto object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="2a9b50c202a04d85===../../uploads/b930a1a6-c07f-454c-9e94-1611e94e5e0f-bd95ea.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Sankranti</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Pongal / Sankranti</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Pongal and Sankranti festivities on campus with colourful kites, traditional attire, and student blessings.</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Item 25 -->
+            <article class="gallery-item break-inside-avoid rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm transition-shadow duration-state-change hover:shadow-md group" data-categories="republic-day management cultural-activities" data-category-label="Republic Day" data-caption="Republic Day Celebrations stage with Chairman R. Rajeshwar Rao, faculty, and a student in patriotic attire." data-editable-date="Republic Day" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAvI8E8YcA71HetndycQYR1MDzdX10mPPKesbadIJiT8izdus8JV7stjR2yYMBoFdHxRWzyOKx3E450d7Mo9N-z6bnR_qW9sef1JzmDulR_1uYZxS4T5IB7JYMkHJdpiC5JJim5EtYSYFmxcK13LNLxGHGWCZl63qRlqJyKjuMdb5_m4o-bxd6f4yDXRGHR2hIrRl0uTuHmUXYuNc_tMbFQE4CjqElA_HltEmk5CYslTRDm8RGw_pKZtg" data-stitch-original-data-src="dd6a61efa53fc1c4===../../uploads/img_6393-bf73e5.jpg">
+              <button type="button" class="gallery-trigger block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <div class="relative overflow-hidden bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvI8E8YcA71HetndycQYR1MDzdX10mPPKesbadIJiT8izdus8JV7stjR2yYMBoFdHxRWzyOKx3E450d7Mo9N-z6bnR_qW9sef1JzmDulR_1uYZxS4T5IB7JYMkHJdpiC5JJim5EtYSYFmxcK13LNLxGHGWCZl63qRlqJyKjuMdb5_m4o-bxd6f4yDXRGHR2hIrRl0uTuHmUXYuNc_tMbFQE4CjqElA_HltEmk5CYslTRDm8RGw_pKZtg" alt="Republic Day Celebrations stage at Sri Vaishnavi High School" class="w-full h-auto object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="dd6a61efa53fc1c4===../../uploads/img_6393-bf73e5.jpg">
+                  <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-deep-navy-blue/80 text-pure-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-state-change" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                  </span>
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Republic Day</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Republic Day</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface text-pretty">Republic Day Celebrations stage with Chairman R. Rajeshwar Rao, faculty, and a student in patriotic attire.</p>
+                </div>
+              </button>
+            </article>
+
+          </div>
+
+          <!-- Empty Category Message (Hidden unless an empty category is shown & clicked) -->
+          <div id="gallery-empty-state" hidden class="rounded-lg bg-surface border border-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[36px] text-outline" aria-hidden="true">photo_camera</span>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-primary">No photographs added to this category yet</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Authentic school photographs will appear here as soon as they are uploaded.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: FEATURED SCHOOL MOMENTS -->
+      <section id="featured-moments" class="bg-surface py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase tracking-wider">HIGHLIGHTS</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">Featured School Moments</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Memorable celebrations, academic exhibitions, and educational journeys from our school calendar.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Featured Card 1 -->
+            <article class="featured-moment-card rounded-xl bg-surface-container border border-outline-variant overflow-hidden shadow-sm flex flex-col h-full transition-shadow duration-state-change hover:shadow-md group" data-category-label="Independence Day" data-caption="Students dressed as national leaders and teachers gathering around the flagstaff during Independence Day." data-editable-date="Independence Day Celebration" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDUrrgvrS6TP8CfH_TVx3A-W-eo6oUcD3baiGEIKgD1P7rOSOzAA8FOZD2mlJ73yPCFIpHLzhC94btQxpgzKvgsJ9lFB12RCzVf4wFhtk36otT8abpM6LETOeTK4qEpBcdi3AeHd4ZaTHpnqzLvMBqfgKGPeddeS7cY_N14Ga1n1WoVltFH7YbDKzNvsi_9FMYVEAk5eqZ1LvjfiPuFgWRkUyjNUckh-M1o6d4ExXjbebULPfZM9fKqLg" data-stitch-original-data-src="e4545f8f8b740355===../../uploads/11d5ea57-af27-4421-9858-c88517595b19-6e3549.jpg">
+              <div class="relative overflow-hidden bg-surface-soft">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUrrgvrS6TP8CfH_TVx3A-W-eo6oUcD3baiGEIKgD1P7rOSOzAA8FOZD2mlJ73yPCFIpHLzhC94btQxpgzKvgsJ9lFB12RCzVf4wFhtk36otT8abpM6LETOeTK4qEpBcdi3AeHd4ZaTHpnqzLvMBqfgKGPeddeS7cY_N14Ga1n1WoVltFH7YbDKzNvsi_9FMYVEAk5eqZ1LvjfiPuFgWRkUyjNUckh-M1o6d4ExXjbebULPfZM9fKqLg" alt="Independence Day celebration in the Sri Vaishnavi High School courtyard" class="w-full h-72 object-cover object-center transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="e4545f8f8b740355===../../uploads/11d5ea57-af27-4421-9858-c88517595b19-6e3549.jpg">
+                <span data-design-text-token="label-sm" class="absolute top-4 left-4 px-gutter-md py-1 rounded-full bg-deep-navy-blue/90 text-golden-yellow font-label text-label-sm uppercase tracking-wider">Independence Day</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Independence Day Flag Hoisting</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Students and teachers gathered in the courtyard for flag hoisting, patriotic costumes, and cultural tributes.
+                </p>
+              </div>
+            </article>
+
+            <!-- Featured Card 2 -->
+            <article class="featured-moment-card rounded-xl bg-surface-container border border-outline-variant overflow-hidden shadow-sm flex flex-col h-full transition-shadow duration-state-change hover:shadow-md group" data-category-label="Student Activities" data-caption="Students showcasing handmade charts and models for National Mathematics Day at the Math&#39;s Museum." data-editable-date="National Mathematics Day" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBHzYRqM1NeFAQ8ywVy9zllCpmjYmPHl-L_6Vs9XIasJ8ayqrTTbbDv9nd8DJbGAMsNEroAYxv5PXNAnIZA2stADIExfAvHC65qcH5XXpJyiTw686dLuos_YIRfMYk5IV_ER4jhWDG1gHYBY2xpAMhf3qLBcHUundhBx5Vqp2cdkt55Po5wVziN-M3uefDZT6sw1cKCVpulE_rjws2O-g2suO4U-UtUQ3AqBtTU3cJbFk-vFqFSVIj4BQ" data-stitch-original-data-src="fef24de2ed57fa15===../../uploads/8b0d856f-3c19-4a2c-9dca-44603f380544-fc3a74.jpg">
+              <div class="relative overflow-hidden bg-surface-soft">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHzYRqM1NeFAQ8ywVy9zllCpmjYmPHl-L_6Vs9XIasJ8ayqrTTbbDv9nd8DJbGAMsNEroAYxv5PXNAnIZA2stADIExfAvHC65qcH5XXpJyiTw686dLuos_YIRfMYk5IV_ER4jhWDG1gHYBY2xpAMhf3qLBcHUundhBx5Vqp2cdkt55Po5wVziN-M3uefDZT6sw1cKCVpulE_rjws2O-g2suO4U-UtUQ3AqBtTU3cJbFk-vFqFSVIj4BQ" alt="Students presenting Mathematics Day projects and charts" class="w-full h-72 object-cover object-center transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="fef24de2ed57fa15===../../uploads/8b0d856f-3c19-4a2c-9dca-44603f380544-fc3a74.jpg">
+                <span data-design-text-token="label-sm" class="absolute top-4 left-4 px-gutter-md py-1 rounded-full bg-deep-navy-blue/90 text-golden-yellow font-label text-label-sm uppercase tracking-wider">Academic Exhibition</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Math&#39;s Museum &amp; Mathematics Day</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Young learners designed and presented visual charts on fractions, geometry, and arithmetic concepts in the campus courtyard.
+                </p>
+              </div>
+            </article>
+
+            <!-- Featured Card 3 -->
+            <article class="featured-moment-card rounded-xl bg-surface-container border border-outline-variant overflow-hidden shadow-sm flex flex-col h-full transition-shadow duration-state-change hover:shadow-md group" data-category-label="Sankranti" data-caption="Traditional Sankranti festivities with colourful rangoli designs, teachers, and students." data-editable-date="Sankranti Celebration" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCqzuVUK7DASAPwxDrwEIDP4ENtxT3_FKoZIDMTpvkaNscz6AIMTDRV4YhF0zCo2q8JzFeaxlUiMhAjqWRb7emE3VC18Ppd_8CO9tShIk5ZfGb1lmeFyAx6tKpJbIwqJznJJ7U24cbjrHvhPFmKVFkwdpjsz5FMe_s70mmqKAhPCXkslw8KNJnzDN4Z5GUEyVGvGKs3r9ywj2AGX1N-UBZ7SpZeYvn72cP4BwVhEJ4H4Wf2kVfYU09w3w" data-stitch-original-data-src="99220126926f6c8f===../../uploads/1492c7e8-d44b-41bb-b935-cce17d8d1995-fe6074.jpg">
+              <div class="relative overflow-hidden bg-surface-soft">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqzuVUK7DASAPwxDrwEIDP4ENtxT3_FKoZIDMTpvkaNscz6AIMTDRV4YhF0zCo2q8JzFeaxlUiMhAjqWRb7emE3VC18Ppd_8CO9tShIk5ZfGb1lmeFyAx6tKpJbIwqJznJJ7U24cbjrHvhPFmKVFkwdpjsz5FMe_s70mmqKAhPCXkslw8KNJnzDN4Z5GUEyVGvGKs3r9ywj2AGX1N-UBZ7SpZeYvn72cP4BwVhEJ4H4Wf2kVfYU09w3w" alt="Sankranti festival celebration at Sri Vaishnavi High School" class="w-full h-72 object-cover object-center transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="99220126926f6c8f===../../uploads/1492c7e8-d44b-41bb-b935-cce17d8d1995-fe6074.jpg">
+                <span data-design-text-token="label-sm" class="absolute top-4 left-4 px-gutter-md py-1 rounded-full bg-deep-navy-blue/90 text-golden-yellow font-label text-label-sm uppercase tracking-wider">Sankranti</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Sankranti Traditional Celebrations</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Students and teachers celebrated harvest traditions in festive attire alongside hand-drawn courtyard rangoli.
+                </p>
+              </div>
+            </article>
+
+            <!-- Featured Card 4 -->
+            <article class="featured-moment-card rounded-xl bg-surface-container border border-outline-variant overflow-hidden shadow-sm flex flex-col h-full transition-shadow duration-state-change hover:shadow-md group" data-category-label="Student Activities" data-caption="Students and teachers exploring cultural heritage during an educational excursion to Tribal Museum I.T.D.A. Bhadrachalam." data-editable-date="Educational Excursion" data-src="https://lh3.googleusercontent.com/aida/ALJJyrA0M4GK1-n9bHhIncoGwO1LZWzUtnCaV3_wSQA7tbf-a_Pxaezwd6B0PbMo2PyJ21xOVJ1oKEzg8QQR1Sy6Qsl5SmG1y5QzjpvnbDEd9qCUAEDQnoSMq7hwNfsivn-27PxAeTVUWmSKtfZCrPZmDD9XCViT-e9KW7sKXU5TfsG4KTgc6EJZNQ8RplPLNijsAXhke8t9FPZX0aM20E2iZ8eeo-s6CLE2Gzpjh1A_NqQF3u5Xs38lgCwl" data-stitch-original-data-src="db6c224b73c81caf===../../uploads/21a2e58f-6172-4cd4-a833-93a8905cba7a-6c52e9.jpg">
+              <div class="relative overflow-hidden bg-surface-soft">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0M4GK1-n9bHhIncoGwO1LZWzUtnCaV3_wSQA7tbf-a_Pxaezwd6B0PbMo2PyJ21xOVJ1oKEzg8QQR1Sy6Qsl5SmG1y5QzjpvnbDEd9qCUAEDQnoSMq7hwNfsivn-27PxAeTVUWmSKtfZCrPZmDD9XCViT-e9KW7sKXU5TfsG4KTgc6EJZNQ8RplPLNijsAXhke8t9FPZX0aM20E2iZ8eeo-s6CLE2Gzpjh1A_NqQF3u5Xs38lgCwl" alt="Students on an educational excursion to Tribal Museum Bhadrachalam" class="w-full h-72 object-cover object-center transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="db6c224b73c81caf===../../uploads/21a2e58f-6172-4cd4-a833-93a8905cba7a-6c52e9.jpg">
+                <span data-design-text-token="label-sm" class="absolute top-4 left-4 px-gutter-md py-1 rounded-full bg-deep-navy-blue/90 text-golden-yellow font-label text-label-sm uppercase tracking-wider">Educational Excursion</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Tribal Museum Field Visit</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Guided outdoor learning visits that help students connect classroom lessons with regional history and heritage.
+                </p>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 4: CLOSING SECTION -->
+      <section id="admission-cta" class="bg-primary text-pure-white py-section border-t border-royal-blue">
+        <div class="max-w-5xl mx-auto px-gutter-md md:px-gutter-lg text-center flex flex-col items-center gap-gutter-lg">
+          <div class="w-16 h-1 rounded-full bg-accent" aria-hidden="true"></div>
+
+          <div class="flex flex-col items-center gap-gutter-md max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white text-balance">Every Picture Tells a Story</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-soft-light-blue text-pretty">Discover the learning, happiness, creativity and memorable moments of our school community.</p>
+          </div>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-accent text-on-accent font-label text-label-lg tracking-wide shadow-md transition-colors duration-state-change ease-state-change hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary active:scale-[0.99]">
+            <span data-design-text-token="label-lg">ENQUIRE FOR ADMISSIONS</span>
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shared Shell) -->
+    <footer class="bg-deep-navy-blue text-soft-light-blue border-t border-royal-blue">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+
+          <div class="md:col-span-6 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6IZQI9AXGdJOUqg0Uvsf0ew-kqVdgjgEQ4bWMVGG_8T5j0JPWL_vIAhgwKTWJjFFQd5wXRzdhAnB83SAlZUwCtsfQIwSdTHJ3Sl_NazUHsrgvyPa30D71_RglG2nRBF8mYzWvgZwP80GH45UkBOiXfY4rZT3ovOroD1PwYND_ePlzvlweIcFctqVFPOb3Q4tXM8mpFcRG6wg3EVmeSOF6cxe7TCUHs-APCQh5zDl0dH8ATBcnnbL7tw" alt="Sri Vaishnavi High School Logo" class="w-11 h-11 object-contain rounded bg-pure-white shrink-0" data-stitch-original-src="fc2f08c6239fbc8a===../../uploads/img_6391-306892.jpg">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-pure-white">Sri Vaishnavi High School</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-soft-light-blue">Magapet, Mulugu District, Telangana, India</span>
+              </div>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-soft-light-blue max-w-prose pt-gutter-xs">
+              Established in 2016 | Nursery to 8th Class | English Medium | Telangana State Board
+            </p>
+          </div>
+
+          <div class="md:col-span-6 flex flex-wrap gap-gutter-md md:justify-end">
+            <a href="../home/Home.html" class="font-label text-label-md text-soft-light-blue hover:text-golden-yellow transition-colors duration-state-change">Home</a>
+            <a href="../home/Home.html#about-story" class="font-label text-label-md text-soft-light-blue hover:text-golden-yellow transition-colors duration-state-change">About Us</a>
+            <a href="../facilities/Facilities.html" class="font-label text-label-md text-soft-light-blue hover:text-golden-yellow transition-colors duration-state-change">Facilities</a>
+            <a href="../team/Team.html" class="font-label text-label-md text-soft-light-blue hover:text-golden-yellow transition-colors duration-state-change">Our Team</a>
+            <a href="#gallery-top" class="font-label text-label-md text-golden-yellow">Gallery</a>
+            <a href="#admission-cta" class="font-label text-label-md text-soft-light-blue hover:text-golden-yellow transition-colors duration-state-change">Admissions</a>
+          </div>
+
+        </div>
+
+        <div class="mt-gutter-lg pt-gutter-md border-t border-royal-blue/60 text-center md:text-left">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-soft-light-blue">Sri Vaishnavi High School — Magapet, Mulugu District</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Click-to-Expand Image Lightbox Modal -->
+  <div id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden class="fixed inset-0 z-50 bg-deep-navy-blue/90 flex items-center justify-center p-gutter-md">
+    <div class="relative w-full max-w-4xl rounded-xl bg-surface border border-outline-variant shadow-2xl overflow-hidden flex flex-col">
+
+      <!-- Lightbox Top Bar -->
+      <div class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-outline-variant bg-surface-soft">
+        <div class="flex items-center gap-gutter-sm">
+          <span id="lightbox-category" data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase tracking-wider">Category</span>
+          <span aria-hidden="true" class="text-outline">|</span>
+          <span id="lightbox-date" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Event Date</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span id="lightbox-counter" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">1 / 1</span>
+          <button id="lightbox-close" type="button" aria-label="Close lightbox" class="w-9 h-9 rounded-full bg-surface border border-outline-variant text-primary hover:bg-primary hover:text-pure-white flex items-center justify-center transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Lightbox Image Stage -->
+      <div class="relative bg-deep-navy-blue flex items-center justify-center p-gutter-md">
+        <button id="lightbox-prev" type="button" aria-label="Previous photo" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface/90 text-primary hover:bg-accent hover:text-on-accent flex items-center justify-center shadow-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chevron_left</span>
+        </button>
+
+        <img id="lightbox-image" src alt class="max-h-[65vh] w-auto max-w-full object-contain rounded">
+
+        <button id="lightbox-next" type="button" aria-label="Next photo" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface/90 text-primary hover:bg-accent hover:text-on-accent flex items-center justify-center shadow-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+
+      <!-- Lightbox Caption -->
+      <div class="px-gutter-lg py-gutter-md bg-surface">
+        <p id="lightbox-caption" data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile / Tablet Navigation Drawer Toggle
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+
+      if (mobileToggle && mobileDrawer && mobileIcon) {
+        mobileToggle.addEventListener('click', function () {
+          const isOpen = !mobileDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            mobileDrawer.setAttribute('hidden', '');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            mobileIcon.textContent = 'menu';
+          } else {
+            mobileDrawer.removeAttribute('hidden');
+            mobileToggle.setAttribute('aria-expanded', 'true');
+            mobileIcon.textContent = 'close';
+          }
+        });
+      }
+
+      // Desktop Dropdown Menus
+      const dropdowns = document.querySelectorAll('.nav-dropdown');
+      function closeAllDropdowns(except) {
+        dropdowns.forEach(function (dd) {
+          if (dd === except) return;
+          const trigger = dd.querySelector('.nav-dropdown-trigger');
+          const menu = dd.querySelector('.nav-dropdown-menu');
+          if (trigger) trigger.setAttribute('aria-expanded', 'false');
+          if (menu) menu.setAttribute('hidden', '');
+        });
+      }
+
+      dropdowns.forEach(function (dd) {
+        const trigger = dd.querySelector('.nav-dropdown-trigger');
+        const menu = dd.querySelector('.nav-dropdown-menu');
+        if (!trigger || !menu) return;
+
+        trigger.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = !menu.hasAttribute('hidden');
+          closeAllDropdowns(dd);
+          if (isOpen) {
+            menu.setAttribute('hidden', '');
+            trigger.setAttribute('aria-expanded', 'false');
+          } else {
+            menu.removeAttribute('hidden');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+
+        dd.addEventListener('mouseenter', function () {
+          closeAllDropdowns(dd);
+          menu.removeAttribute('hidden');
+          trigger.setAttribute('aria-expanded', 'true');
+        });
+
+        dd.addEventListener('mouseleave', function () {
+          menu.setAttribute('hidden', '');
+          trigger.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.addEventListener('click', function () {
+        closeAllDropdowns(null);
+      });
+
+      // Category Filtering
+      const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+      const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+      const countLabel = document.getElementById('gallery-count-label');
+      const emptyState = document.getElementById('gallery-empty-state');
+
+      function getVisibleItems() {
+        return galleryItems.filter(function (item) {
+          return !item.hasAttribute('hidden');
+        });
+      }
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(function (b) {
+            const active = b === btn;
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+            if (active) {
+              b.className = 'gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-primary text-on-primary shadow-sm transition-colors duration-state-change ease-state-change';
+            } else {
+              b.className = 'gallery-filter-btn px-gutter-md py-2 rounded-full font-label text-label-md bg-surface text-on-surface border border-outline-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change ease-state-change';
+            }
+          });
+
+          let visibleCount = 0;
+          galleryItems.forEach(function (item) {
+            const cats = (item.getAttribute('data-categories') || '').split(' ');
+            const match = filter === 'all' || cats.indexOf(filter) !== -1;
+            if (match) {
+              item.removeAttribute('hidden');
+              visibleCount++;
+            } else {
+              item.setAttribute('hidden', '');
+            }
+          });
+
+          if (countLabel) {
+            countLabel.textContent = 'Showing ' + visibleCount + (visibleCount === 1 ? ' photo' : ' photos');
+          }
+          if (emptyState) {
+            if (visibleCount === 0) {
+              emptyState.removeAttribute('hidden');
+            } else {
+              emptyState.setAttribute('hidden', '');
+            }
+          }
+        });
+      });
+
+      // Lightbox Interactions
+      const lightbox = document.getElementById('gallery-lightbox');
+      const lbImage = document.getElementById('lightbox-image');
+      const lbCaption = document.getElementById('lightbox-caption');
+      const lbCategory = document.getElementById('lightbox-category');
+      const lbDate = document.getElementById('lightbox-date');
+      const lbCounter = document.getElementById('lightbox-counter');
+      const lbClose = document.getElementById('lightbox-close');
+      const lbPrev = document.getElementById('lightbox-prev');
+      const lbNext = document.getElementById('lightbox-next');
+
+      let activeList = [];
+      let currentIndex = 0;
+
+      function renderLightbox() {
+        const current = activeList[currentIndex];
+        if (!current) return;
+        const src = current.getAttribute('data-src') || '';
+        const caption = current.getAttribute('data-caption') || '';
+        const category = current.getAttribute('data-category-label') || '';
+        const date = current.getAttribute('data-editable-date') || '';
+
+        if (lbImage) {
+          lbImage.setAttribute('src', src);
+          lbImage.setAttribute('alt', caption);
+        }
+        if (lbCaption) lbCaption.textContent = caption;
+        if (lbCategory) lbCategory.textContent = category;
+        if (lbDate) lbDate.textContent = date;
+        if (lbCounter) lbCounter.textContent = (currentIndex + 1) + ' / ' + activeList.length;
+      }
+
+      function openLightbox(list, index) {
+        activeList = list;
+        currentIndex = index;
+        renderLightbox();
+        if (lightbox) {
+          lightbox.removeAttribute('hidden');
+        }
+      }
+
+      function closeLightbox() {
+        if (lightbox) {
+          lightbox.setAttribute('hidden', '');
+        }
+      }
+
+      galleryItems.forEach(function (item) {
+        const trigger = item.querySelector('.gallery-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', function () {
+          const visible = getVisibleItems();
+          const idx = visible.indexOf(item);
+          openLightbox(visible, idx >= 0 ? idx : 0);
+        });
+      });
+
+      const featuredCards = Array.from(document.querySelectorAll('.featured-moment-card'));
+      featuredCards.forEach(function (card, idx) {
+        card.style.cursor = 'pointer';
+        card.addEventListener('click', function () {
+          openLightbox(featuredCards, idx);
+        });
+      });
+
+      if (lbClose) lbClose.addEventListener('click', closeLightbox);
+      if (lbPrev) {
+        lbPrev.addEventListener('click', function () {
+          if (!activeList.length) return;
+          currentIndex = (currentIndex - 1 + activeList.length) % activeList.length;
+          renderLightbox();
+        });
+      }
+      if (lbNext) {
+        lbNext.addEventListener('click', function () {
+          if (!activeList.length) return;
+          currentIndex = (currentIndex + 1) % activeList.length;
+          renderLightbox();
+        });
+      }
+
+      if (lightbox) {
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeAllDropdowns(null);
+          closeLightbox();
+        } else if (lightbox && !lightbox.hasAttribute('hidden')) {
+          if (e.key === 'ArrowLeft' && lbPrev) lbPrev.click();
+          if (e.key === 'ArrowRight' && lbNext) lbNext.click();
+        }
+      });
+
+      // Touch Swipe Support for Lightbox on Mobile
+      if (lightbox) {
+        let touchStartX = 0;
+        lightbox.addEventListener('touchstart', function (e) {
+          if (e.changedTouches && e.changedTouches.length) {
+            touchStartX = e.changedTouches[0].screenX;
+          }
+        }, { passive: true });
+        lightbox.addEventListener('touchend', function (e) {
+          if (!e.changedTouches || !e.changedTouches.length) return;
+          const diff = e.changedTouches[0].screenX - touchStartX;
+          if (Math.abs(diff) > 40) {
+            if (diff > 0 && lbPrev) lbPrev.click();
+            if (diff < 0 && lbNext) lbNext.click();
+          }
+        }, { passive: true });
+      }
+    })();
+  </script>
+
+
+</body></html>

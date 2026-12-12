@@ -1,0 +1,6 @@
+{
+  "name": "Sri Vaishnavi High School",
+  "description": "Official web application for Sri Vaishnavi High School, Magapet, Mulugu District, Telangana — Nursery to 8th Class, English Medium, Telangana State Board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
